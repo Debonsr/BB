@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy 3 Months, Bb 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Ambient floating decorations (hearts + tulips + hydrangeas) -->
+<div class="bloom-field" id="bloomField" aria-hidden="true"></div>
+
+<!-- ===================== LOCK SCREEN ===================== -->
+<section id="lockScreen" class="lock-screen">
+  <div class="lock-card">
+    <span class="lock-eyebrow">a little something for you</span>
+    <h1 class="lock-title">Bubbles &amp; Beau</h1>
+    <p class="lock-sub">This page is just for you. Enter the code to open it 💌</p>
+
+    <form id="lockForm" class="lock-form" autocomplete="off">
+      <input
+        type="password"
+        inputmode="numeric"
+        pattern="[0-9]*"
+        maxlength="4"
+        id="passwordInput"
+        class="lock-input"
+        placeholder="• • • •"
+        aria-label="Enter password"
+      />
+      <button type="submit" class="lock-button">Open</button>
+    </form>
+
+    <p id="lockError" class="lock-error">That's not quite it — try again 🌷</p>
+
+    <button type="button" id="hintButton" class="hint-button">Need a hint?</button>
+    <p id="hintText" class="hint-text">Hint: it's the two days we became a couple 💕</p>
+  </div>
+</section>
+
+<!-- ===================== MAIN SITE ===================== -->
+<div id="mainSite" class="main-site" hidden>
+
+  <!-- Music control -->
+  <audio id="bgAudio" src="assets/fearless.mp3" loop preload="none"></audio>
+  <button id="musicToggle" class="music-toggle" aria-pressed="false">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Play our song</span>
+  </button>
+
+  <!-- ---------- HERO ---------- -->
+  <header class="hero">
+    <div class="hero-frame reveal">
+      <img src="images/hero.jpeg" alt="Bubbles and Beau at the Palace of Fine Arts, San Francisco" />
+    </div>
+    <h1 class="hero-message reveal">Happy 3 Months,<br>bb</h1>
+    <p class="hero-date">May 23, 2026 — forever in the making</p>
+    <div class="scroll-cue" aria-hidden="true">↓</div>
+  </header>
+
+  <!-- ---------- COLLAGE ---------- -->
+  <section class="section collage-section">
+    <h2 class="section-title reveal">a few of my favorite moments</h2>
+    <div class="collage">
+      <img class="collage-img c1 reveal" src="images/collage-1.jpeg" alt="A candid photo of us" />
+      <img class="collage-img c2 reveal" src="images/collage-2.jpeg" alt="A candid photo of us" />
+      <img class="collage-img c3 reveal" src="images/collage-3.jpeg" alt="A candid photo of us" />
+      <img class="collage-img c4 reveal" src="images/collage-4.jpeg" alt="A candid photo of us" />
+      <img class="collage-img c5 reveal" src="images/collage-5.jpeg" alt="A candid photo of us" />
+    </div>
+  </section>
+
+  <!-- ---------- FAVORITE THINGS ---------- -->
+  <section class="section favorites-section">
+    <h2 class="section-title reveal">Bubbles' Favorite Things <span class="section-sub">(my girlfriend)</span></h2>
+    <div class="favorites-grid">
+
+      <div class="favorite-card reveal">
+        <svg viewBox="0 0 120 120" class="favorite-icon" aria-hidden="true">
+          <path d="M60 15c15 0 27 12 27 27 0 3-.3 5-1 7H34c-.7-2-1-4-1-7 0-15 12-27 27-27z" fill="#ffd7e6" stroke="#c2185b" stroke-width="2.5"/>
+          <path d="M35 49h50l-7 20a18 18 0 0 1-36 0z" fill="#fff6f9" stroke="#c2185b" stroke-width="2.5"/>
+          <path d="M43 69l4 30a3 3 0 0 0 6 0l3-24" stroke="#c2185b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M64 75l4 24a3 3 0 0 0 6 0l3-22" stroke="#c2185b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <circle cx="46" cy="35" r="3" fill="#c2185b"/>
+          <circle cx="60" cy="28" r="3" fill="#c2185b"/>
+          <circle cx="74" cy="36" r="3" fill="#c2185b"/>
+        </svg>
+        <h3>Ice Cream</h3>
+        <p>Any flavor, any weather — it's always a good idea.</p>
+      </div>
+
+      <div class="favorite-card reveal">
+        <svg viewBox="0 0 120 120" class="favorite-icon" aria-hidden="true">
+          <rect x="20" y="55" width="10" height="45" fill="#fff6f9" stroke="#c2185b" stroke-width="2.5"/>
+          <rect x="33" y="40" width="12" height="60" fill="#ffd7e6" stroke="#c2185b" stroke-width="2.5"/>
+          <rect x="48" y="60" width="9" height="40" fill="#fff6f9" stroke="#c2185b" stroke-width="2.5"/>
+          <rect x="60" y="25" width="14" height="75" fill="#ffd7e6" stroke="#c2185b" stroke-width="2.5"/>
+          <path d="M67 25l4-10 4 10z" fill="#c2185b"/>
+          <rect x="77" y="45" width="10" height="55" fill="#fff6f9" stroke="#c2185b" stroke-width="2.5"/>
+          <rect x="90" y="58" width="10" height="42" fill="#ffd7e6" stroke="#c2185b" stroke-width="2.5"/>
+        </svg>
+        <h3>New York</h3>
+        <p>The skyline, the energy, the city that never sits still.</p>
+      </div>
+
+      <div class="favorite-card reveal">
+        <svg viewBox="0 0 120 120" class="favorite-icon" aria-hidden="true">
+          <path d="M15 85 Q35 45 60 60 Q85 45 105 85" fill="none" stroke="#c2185b" stroke-width="3" stroke-linecap="round"/>
+          <line x1="35" y1="47" x2="35" y2="90" stroke="#c2185b" stroke-width="2.5"/>
+          <line x1="85" y1="47" x2="85" y2="90" stroke="#c2185b" stroke-width="2.5"/>
+          <path d="M20 60h30M75 60h30" stroke="#c2185b" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <path d="M10 92 Q60 100 110 92" fill="none" stroke="#a78bd1" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <h3>San Francisco</h3>
+        <p>Foggy mornings, golden bridges, and where our story lives.</p>
+      </div>
+
+      <div class="favorite-card reveal">
+        <svg viewBox="0 0 120 120" class="favorite-icon" aria-hidden="true">
+          <path d="M58 100V52" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/>
+          <path d="M58 100c10-3 10-3 20 2" stroke="#8a5a2b" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <g stroke="#c2185b" stroke-width="2" fill="#6ea559">
+            <path d="M58 52C40 44 28 46 18 40c8 16 24 20 40 18z"/>
+            <path d="M58 52C48 34 50 20 44 8c14 6 20 22 14 44z"/>
+            <path d="M58 52C68 32 82 24 96 26c-6 16-22 26-38 26z"/>
+            <path d="M58 52C74 48 84 54 98 50c-10 12-26 14-40 2z"/>
+            <path d="M58 52C46 58 40 70 40 82c8-6 14-16 18-30z"/>
+          </g>
+          <circle cx="88" cy="86" r="9" fill="#ffd7e6" stroke="#c2185b" stroke-width="2"/>
+          <circle cx="88" cy="86" r="3" fill="#e0568a"/>
+          <path d="M88 77v-7M97 86h7M79 86h-7M94.9 92.9l5 5M81.1 92.9l-5 5M94.9 79.1l5-5M81.1 79.1l-5-5" stroke="#ff9dbb" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h3>Hawaii</h3>
+        <p>Palm trees, hibiscus flowers, and dreamy island air.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ---------- PETS ---------- -->
+  <section class="section pets-section">
+    <h2 class="section-title reveal">the other two loves of our life</h2>
+    <div class="pets-grid">
+      <figure class="pet-card reveal">
+        <img src="images/pet-fresa.jpg" alt="Fresa" />
+        <figcaption>Fresa</figcaption>
+      </figure>
+      <figure class="pet-card reveal">
+        <img src="images/pet-beto.jpeg" alt="Beto" />
+        <figcaption>Beto</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ---------- COUNTER ---------- -->
+  <section class="section counter-section">
+    <h2 class="section-title reveal">us, in numbers</h2>
+    <div class="counters">
+      <div class="counter-card reveal">
+        <h3>since we became a couple</h3>
+        <p class="counter-date">May 23, 2026</p>
+        <div class="counter-stats" id="datingCounter">
+          <div class="stat"><span class="stat-num" id="datingDays">0</span><span class="stat-label">days</span></div>
+          <div class="stat"><span class="stat-num" id="datingHours">0</span><span class="stat-label">hours</span></div>
+          <div class="stat"><span class="stat-num" id="datingMinutes">0</span><span class="stat-label">minutes</span></div>
+        </div>
+      </div>
+      <div class="counter-card reveal">
+        <h3>since the day we met</h3>
+        <p class="counter-date">March 10, 2026</p>
+        <div class="counter-stats" id="metCounter">
+          <div class="stat"><span class="stat-num" id="metDays">0</span><span class="stat-label">days</span></div>
+          <div class="stat"><span class="stat-num" id="metHours">0</span><span class="stat-label">hours</span></div>
+          <div class="stat"><span class="stat-num" id="metMinutes">0</span><span class="stat-label">minutes</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- LETTER ---------- -->
+  <section class="section letter-section">
+    <div class="letter-card reveal">
+      <p class="letter-body">
+        Happy three months, bb. Honestly, I don't think you know just how happy and
+        grateful I am to have you in my life. Even with the distance between us, I feel
+        closer to you every single day. I truly can't wait for the day we get to see each
+        other daily and finally be together — I know that will take a little more time, but
+        for you, it will be worth every bit of the wait.
+        <br><br>
+        I know sometimes you think I'm bored, or that I don't want to talk to you, but the
+        truth is I want to spend as much time with you as I possibly can. And even when I
+        seem calm about everything, I'm always thinking of you — especially when you're
+        stressed — and I want you to know I will always be here to support and help you.
+        <br><br>
+        I want you to know there's no other woman like you. You are the most beautiful and
+        loving woman I have ever known.
+        <br><br>
+        I love you.
+      </p>
+      <p class="letter-signature">— yours, always</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>made with 💗 for bubbles</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
